@@ -1,0 +1,191 @@
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 200vh;  
+    background: linear-gradient(90deg, pink 30%, white 50%);
+}
+
+h1 {
+    font-family: Helvetica;
+}
+
+h2 {
+    font-family: Helvetica;
+}
+
+p {
+    font-family: Helvetica;
+}
+
+.studentInformation{
+    position: sticky;
+    top: 0;
+    width: 100%;
+    height: auto;
+    background: linear-gradient(135deg, rgb(222, 139, 139), rgb(255, 182, 193));
+    color: white;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    border-bottom: 3px solid rgb(255, 255, 255);
+    padding: 20px 0;
+}
+
+.header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.header-content h1 {
+    margin: 0;
+    font-size: 2.5em;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    letter-spacing: 1px;
+}
+
+.header-content .subtitle {
+    margin: 8px 0 0 0;
+    font-size: 5 em;
+    opacity: 1;
+    font-weight: 400;
+}
+
+.aboutImg {
+    margin-top: 20px;
+    border-radius: 50%;
+    border-style: solid;
+    border-width: 5px;
+    border-color: rgb(255, 219, 176);
+    
+}
+
+.whiteLine {
+    border: none;
+    border-top: 1px solid white;
+    width: 50%;
+}
+
+.containers-wrapper {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 50px;
+    margin-top: 100px;
+    padding: 0 50px;
+    min-height: 200vh;  /* Increased height significantly */
+    position: relative;  /* Explicit positioning context */
+}
+
+.container {
+    position: sticky;
+    top: 120px;
+    width: 400px;
+    height: 500px;
+    background-color: rgb(222, 139, 139);
+    border-style: solid;
+    border-color: white;
+    border-radius: 20px;
+    z-index: 100;
+    align-self: flex-start;  /* Prevents stretching in flex container */
+}
+
+.container2{
+    width: 700px;
+    height: 500px;
+    background-color: white;
+    border-style: solid;
+    border-color: pink;
+    border-radius: 20px;
+    position: absolute;
+    right: 90px; 
+    padding: 30px;
+    box-sizing: border-box;
+    font-family: Helvetica, Arial, sans-serif;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.details-header {
+    text-align: center;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid pink;
+}
+
+.details-header h3 {
+    margin: 0;
+    color: rgb(222, 139, 139);
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.details-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.details-section {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 15px;
+    border-left: 4px solid pink;
+}
+
+.details-section h4 {
+    margin: 0 0 15px 0;
+    color: rgb(222, 139, 139);
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.info-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 12px;
+    padding: 8px 0;
+    border-bottom: 1px dotted #ddd;
+}
+
+.info-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.info-item .label {
+    font-weight: bold;
+    color: #000000;
+    flex: 0 0 40%;
+    font-size: 14px;
+}
+
+.info-item .value {
+    color: #000000;
+    flex: 1;
+    text-align: right;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+/* Add content area to ensure enough scrolling space */
+.scroll-content {
+    height: 100vh;
+    background: linear-gradient(to bottom, transparent, rgba(222, 139, 139, 0.1));
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #666;
+    font-size: 18px;
+}
+
+/* Ensure body has enough content for sticky to work properly */
+body::after {
+    content: '';
+    display: block;
+    height: 50vh;  /* Extra space at the bottom */
+}
