@@ -17,7 +17,7 @@ p {
     font-family: Helvetica;
 }
 
-.studentInformation{
+.studentInformation {
     position: sticky;
     top: 0;
     width: 100%;
@@ -80,6 +80,7 @@ p {
 
 .container {
     position: sticky;
+    left: 150;
     top: 120px;
     width: 400px;
     height: 500px;
@@ -88,12 +89,12 @@ p {
     border-color: white;
     border-radius: 20px;
     z-index: 100;
-    align-self: flex-start;  /* Prevents stretching in flex container */
+    align-self: flex-start;  
 }
 
-.container2{
+.container2 {
     width: 700px;
-    height: 500px;
+    height: 800px;
     background-color: white;
     border-style: solid;
     border-color: pink;
@@ -103,7 +104,23 @@ p {
     padding: 30px;
     box-sizing: border-box;
     font-family: Helvetica, Arial, sans-serif;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0);
+}
+
+.container3 {
+    width: 700px;
+    height: 500px;
+    background-color: white;
+    border-style: solid;
+    border-color: pink;
+    border-radius: 20px;
+    position: absolute;
+    top: 820px;
+    right: 90px;
+    padding: 30px;
+    box-sizing: border-box;
+    font-family: Helvetica, Arial, sans-serif;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
 .details-header {
@@ -123,7 +140,7 @@ p {
 .details-grid {
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 10px;
 }
 
 .details-section {
@@ -131,9 +148,12 @@ p {
     padding: 20px;
     border-radius: 15px;
     border-left: 4px solid pink;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
 }
 
 .details-section h4 {
+    text-align: center;
     margin: 0 0 15px 0;
     color: rgb(222, 139, 139);
     font-size: 18px;
@@ -169,23 +189,4 @@ p {
     text-align: right;
     font-size: 14px;
     line-height: 1.4;
-}
-
-/* Add content area to ensure enough scrolling space */
-.scroll-content {
-    height: 100vh;
-    background: linear-gradient(to bottom, transparent, rgba(222, 139, 139, 0.1));
-    margin-top: 50px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #666;
-    font-size: 18px;
-}
-
-/* Ensure body has enough content for sticky to work properly */
-body::after {
-    content: '';
-    display: block;
-    height: 50vh;  /* Extra space at the bottom */
 }
